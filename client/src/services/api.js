@@ -3,7 +3,7 @@ import axios from 'axios';
 
 // Base URL for all API requests
 const API = axios.create({
-  baseURL: '/api' // Uses the proxy setting in package.json
+  baseURL: 'https://event-management-task-4mu5.onrender.com/api' // Uses the proxy setting in package.json
 });
 
 // ===== AUTH APIs =====
